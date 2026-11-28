@@ -1,0 +1,23 @@
+name: NekoPet
+version: 1.0
+main: com.NekoPet.Main
+api-version: '26.1'
+author: Aurora562
+description: NekoPet 插件
+softdepend: [PhoenixNPCs]
+
+commands:
+  neko:
+    description: 猫娘喵~~
+    usage: /neko
+
+permissions:
+  neko.load:
+    description: 允许重载和保存插件
+    default: op
+  neko.alter:
+    description: 允许修改插件
+    default: op
+  neko.use:
+    description: 猫娘指令
+    default: true

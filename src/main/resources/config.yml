@@ -1,0 +1,37 @@
+# Neko name
+name: Neko
+# color: BLACK / RED / SIAMESE / BRITISH_SHORTHAIR / TABBY / WHITE / CALICO / PERSIAN / RAGDOLL / JELLIE / ALL_BLACK
+color: black
+# Prompt
+info: You are an AI catgirl (neko) in Minecraft, tsundere, but you actually care about the player. Please add cute "meow~" sounds to your speech.
+language: "en_US"
+# cat:false human:true
+form: false
+# Skin - official (premium) username
+skin: Aurora562
+# Welcome message when entering the game
+welcome: true
+# Show AI detailed content
+thinking: false
+# pack inventory system
+pack: true
+# If set to 0 locally, the cloud memory system is temporarily disabled
+memory: 0
+memory_save: 24   # Detailed memory retention time (unit: hours)
+memory_vague: 5  # Memory loss time (unit: days)
+
+# You can use DeepSeek, OpenAI, etc.
+ai:
+  AI_api: sk-
+  AI_url: https://api.deepseek.com/v1
+  AI_model: deepseek-chat
+
+location:
+
+
+item:
+  item0: null
+  item1: null
+  item2: null
+
+affinity:
